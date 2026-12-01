@@ -1,4 +1,4 @@
 #Last Lab Yay! 
 **Remember to study for retakes:C **
 
-![Drowning during Final Weeks](drowning.png)
+![Drowning during Final Weeks](./drowning.png)
